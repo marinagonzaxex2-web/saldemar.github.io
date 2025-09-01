@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>saldemar.ar | Maquillaje y Brownies</title>
+  <meta name="description" content="saldemar.ar — Tienda de maquillaje y pedidos de brownies por encargo. Pagá con Mercado Pago o efectivo. Pedidos con 2 días de anticipación." />
+  <link rel="icon" href="favicon.ico" />
+
+  <!-- Fuentes Cormorant -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Cormorant+SC:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="saldemar.ar | Maquillaje y Brownies" />
+  <meta property="og:description" content="Galería de maquillaje y pedidos de brownies por encargo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og-image.jpg" />
+  <meta property="og:locale" content="es_AR" />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="mar.css">
+  <style>
+    /* --- Formulario --- */
+    form.pedido-form{background:#f7efe7;padding:20px;border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.08);max-width:600px;margin:20px auto;}
+    form.pedido-form label{display:block;margin:10px 0 4px;font-weight:600}
+    form.pedido-form input,form.pedido-form select,form.pedido-form textarea{
+      width:100%;padding:10px;border:1px solid #d5c3b5;border-radius:10px;font-size:15px
+    }
+    form.pedido-form textarea{min-height:80px;resize:vertical}
+    .hidden{display:none}
+    .pedido-btn{margin-top:14px;width:100%;padding:12px;border:none;border-radius:12px;background:#7b4b33;color:#fff;font-size:16px;cursor:pointer;font-weight:700}
+    .pedido-btn:active{transform:translateY(1px)}
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="Logo saldemar.ar" id="logo" />
+
+  <header>
+    <div class="container">
+      <div class="brand">
+        <img src="logo.png" alt="Mini logo" width="36" height="36" style="border-radius:8px" />
+        <h1>saldemar.ar</h1>
+      </div>
+      <nav>
+        <a href="#galeria-maquillaje">Maquillaje</a>
+        <a href="#brownies">Brownies</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+     <!-- Maquillaje -->
+    <section id="galeria-maquillaje">
+      <h2>Maquillaje</h2>
+      <div class="gallery">
+        <article class="product"><img src="turbante.png" alt="Turbanté"/><h3 class="product-name">Turbanté</h3><p class="product-price">$2.400</p></article>
+        <article class="product"><img src="brochas.png" alt="Brocha"/><h3 class="product-name">Brocha</h3><p class="product-price">$3.400</p></article>
+        <article class="product"><img src="lipoil.png" alt="Lip Gloss Oil"/><h3 class="product-name">Lip Gloss Oil</h3><p class="product-price">$5.000</p></article>
+        <article class="product"><img src="mascarillas.png" alt="Mascarillas"/><h3 class="product-name">Mascarillas</h3><p class="product-price">$2.000</p></article>
+        <article class="product"><img src="perillas.png" alt="Perillas"/><h3 class="product-name">Perillas</h3><p class="product-price">$2.000</p></article>
+        <article class="product"><img src="fresitas.png" alt="Lip Balm Frutilla/Fresa Llavero"/><h3 class="product-name">Lip Balm Fresa Llavero</h3><p class="product-price">$3.000</p></article>
+        <article class="product"><img src="mascaradepestana-2en1.png" alt="Máscara de pestañas"/><h3 class="product-name">Máscara de pestañas</h3><p class="product-price">$4.000</p></article>
+        <article class="product"><img src="polvo.png" alt="Polvo Traslúcido"/><h3 class="product-name">Polvo Traslúcido</h3><p class="product-price">$4.500</p></article>
+        <article class="product"><img src="espejo.png" alt="Espejo"/><h3 class="product-name">Espejo</h3><p class="product-price">$3.000</p></article>
+        <article class="product"><img src="setdevincha.png" alt="Set vincha y muñequera"/><h3 class="product-name">Set vincha y muñequera</h3><p class="product-price">$5.000</p></article>
+
+        <article class="product"><img src="geldecejas.png" alt="Gel para cejas"/><h3 class="product-name">Gel para cejas</h3><p class="product-price">$4.800</p></article>
+
+        <article class="product"><img src="lipbalmcorazon.png" alt="Lip Balm corazón Pink 21"/><h3 class="product-name">Lip Balm corazón Pink 21</h3><p class="product-price">$2.000</p></article>
+        <article class="product"><img src="lapizpink21.png" alt="Delineador de ojos"/><h3 class="product-name">Delineador de ojos</h3><p class="product-price">$7.600</p></article>
+        <article class="product"><img src="contorno.png" alt="Contorno líquido"/><h3 class="product-name">Contorno líquido</h3><p class="product-price">$5.400</p></article>
+        <article class="product"><img src="sombras.png" alt="Sombra Mely"/><h3 class="product-name">Sombra Mely</h3><p class="product-price">$3.000</p></article>
+        <article class="product"><img src="bronzer.png" alt="Bronzer/Iluminador"/><h3 class="product-name">Bronzer / Iluminador</h3><p class="product-price">$4.500</p></article>
+        <article class="product"><img src="tinta.png" alt="Tinta para labios"/><h3 class="product-name">Tinta para labios</h3><p class="product-price">$1.600</p></article>
+      </div>
+    </section>
+
+    <!-- Brownies -->
+    <section id="brownies">
+      <h2>Brownies</h2>
+      <p><em>Pedidos con 2 días de anticipación</em></p>
+      <ul>
+        <li>Brownies simples — $1.000</li>
+        <li>Brownies con nueces — $1.500</li>
+        <li>Brownies con chispas de chocolate marroc — $2.000</li>
+        <li>Brownie con Ferrero Rocher — $5.000</li>
+        <li>Brownie con Kinder — $5.000</li>
+        <li>Brownie con Rocklets — $2.000</li>
+        <li>Brownie con Oreo — $2.000</li>
+        <li>Brownie con Malvavisco — $2.000</li>
+        <li>Brownie con Trufa — $2.000</li>
+        <li>Bañado de chocolate — $1.000</li>
+        <li>Brownie con dulce de leche y merengue — $3.000</li>
+        <li>Brookies — $4.000</li>
+      </ul>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Consultas y pedidos por Instagram:</p>
+      <a href="https://instagram.com/saldemar.ar" target="_blank" class="btn-instagram">@saldemar.ar</a>
+      <p>Métodos de pago: Mercado Pago y efectivo.</p>
+
+      <!-- 🚀 Formulario de pedidos -->
+      <form id="formPedido" class="pedido-form">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" required placeholder="Tu nombre">
+
+        <label for="telefono">Teléfono o WhatsApp</label>
+        <input id="telefono" required placeholder="Ej: +54 9 11 1234 5678">
+
+        <label for="rubro">Rubro</label>
+        <select id="rubro" required>
+          <option value="" disabled selected>Seleccioná</option>
+          <option value="brownies">Brownies</option>
+          <option value="maquillaje">Maquillaje</option>
+        </select>
+
+        <!-- Brownies -->
+        <div id="sec-brownies" class="hidden">
+          <label for="sabor">Sabor</label>
+          <select id="sabor">
+            <option value="" disabled selected>Seleccioná un sabor</option>
+            <option>Simples</option>
+            <option>Nueces</option>
+            <option>Marroc</option>
+            <option>Ferrero Rocher</option>
+            <option>Kinder</option>
+            <option>Rocklets</option>
+            <option>Oreo</option>
+            <option>Malvavisco</option>
+            <option>Trufa</option>
+            <option>Bañado de chocolate</option>
+            <option>Dulce de leche y merengue</option>
+            <option>Brookies</option>
+          </select>
+
+          <label for="cantidadBrownies">Cantidad (unidades)</label>
+          <input type="number" id="cantidadBrownies" min="1" placeholder="Ej: 12">
+        </div>
+
+        <!-- Maquillaje -->
+        <div id="sec-maquillaje" class="hidden">
+          <label for="producto">Producto</label>
+          <select id="producto">
+            <option value="" disabled selected>Elegí un producto</option>
+            <option>Labial</option>
+            <option>Brocha</option>
+            <option>Polvo traslúcido</option>
+            <option>Delineador</option>
+            <option>Otro</option>
+          </select>
+
+          <label for="cantidadMakeup">Cantidad</label>
+          <input type="number" id="cantidadMakeup" min="1" placeholder="Ej: 2">
+
+          <label for="tono">Tono/Color (opcional)</label>
+          <input id="tono" placeholder="Ej: rojo, beige, etc.">
+        </div>
+
+        <label for="comentarios">Comentarios adicionales</label>
+        <textarea id="comentarios" placeholder="¿Algo especial para tu pedido?"></textarea>
+
+        <button class="pedido-btn" type="submit">Enviar pedido por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> saldemar.ar — Hecho con ♥
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    const rubro=document.getElementById('rubro');
+    const secBrownies=document.getElementById('sec-brownies');
+    const secMakeup=document.getElementById('sec-maquillaje');
+
+    rubro.addEventListener('change',()=>{
+      secBrownies.classList.toggle('hidden',rubro.value!=='brownies');
+      secMakeup.classList.toggle('hidden',rubro.value!=='maquillaje');
+    });
+
+    const TU_NUMERO="5491171299670"; // 👉 reemplazá por tu número real
+
+    document.getElementById('formPedido').addEventListener('submit',e=>{
+      e.preventDefault();
+      const nombre=document.getElementById('nombre').value.trim();
+      const tel=document.getElementById('telefono').value.trim();
+      const comentarios=document.getElementById('comentarios').value.trim();
+      let detalles="";
+
+      if(rubro.value==='brownies'){
+        const sabor=document.getElementById('sabor').value;
+        const cant=document.getElementById('cantidadBrownies').value;
+        if(!sabor||!cant){alert('Completá sabor y cantidad de brownies');return;}
+        detalles=`Rubro: Brownies%0A• Sabor: ${sabor}%0A• Cantidad: ${cant}`;
+      }else{
+        const prod=document.getElementById('producto').value;
+        const cantM=document.getElementById('cantidadMakeup').value;
+        const tono=document.getElementById('tono').value;
+        if(!prod||!cantM){alert('Completá producto y cantidad de maquillaje');return;}
+        detalles=`Rubro: Maquillaje%0A• Producto: ${prod}%0A• Cantidad: ${cantM}${tono?`%0A• Tono/Color: ${tono}`:""}`;
+      }
+
+      const msg=`Hola Mar 👋, quiero hacer un pedido:%0A%0A${detalles}%0A%0ADatos:%0A• Nombre: ${nombre}%0A• Tel: ${tel}${comentarios?`%0A%0AComentarios:%0A${comentarios}`:""}`;
+      const url=`https://wa.me/${TU_NUMERO}?text=${msg}`;
+      window.open(url,'_blank');
+    });
+  </script>
+</body>
+</html>
